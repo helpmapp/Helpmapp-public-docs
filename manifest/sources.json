@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "https://github.com/helpmapp/Helpmapp-public-docs",
+  "applicationRepository": "https://github.com/helpmapp/HelpmApp (private)",
+  "generatedAt": "2026-12-31",
+  "policy": "Source files are immutable release artefacts. Verify SHA-256 before parsing. No blanket licence is applied to third-party workbooks.",
+  "sources": [
+    {
+      "sourceId": "mhclg-rough-sleeping-annual-snapshot",
+      "releaseId": "autumn-2025",
+      "title": "Rough sleeping snapshot in England: autumn 2025",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "releaseUrl": "https://www.gov.uk/government/statistics/rough-sleeping-snapshot-in-england-autumn-2025",
+      "file": "workbooks/rough-sleeping-annual.ods",
+      "format": "ods",
+      "bytes": 364483,
+      "sha256": "7b7ed536d0d51f837552be0207f76d0f62838ce4e72409370f6482543c710c89",
+      "publicationDate": "2026-02-26",
+      "publicationStatus": "published",
+      "reuse": "Subject to the publisher's current terms and attribution requirements; verify before onward redistribution."
+    },
+    {
+      "sourceId": "mhclg-rough-sleeping-framework",
+      "releaseId": "july-september-2026",
+      "title": "Rough Sleeping Data Framework: July to September 2026",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "releaseUrl": "https://www.gov.uk/government/publications/rough-sleeping-data-framework-july-to-september-2026",
+      "file": "workbooks/rough-sleeping-framework.ods",
+      "format": "ods",
+      "bytes": 1580408,
+      "sha256": "705ef24145edbef0f36a751f57d8283c6249592ce93ee196cb5894fadac89c2a",
+      "publicationDate": null,
+      "publicationStatus": "published",
+      "reuse": "Subject to the publisher's current terms and attribution requirements; verify before onward redistribution."
+    },
+    {
+      "sourceId": "mhclg-statutory-homelessness",
+      "releaseId": "april-june-2026",
+      "title": "Statutory homelessness in England: April to June 2026",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "releaseUrl": "https://www.gov.uk/government/statistics/statutory-homelessness-in-england-april-to-june-2026",
+      "file": "workbooks/statutory-homelessness.ods",
+      "format": "ods",
+      "bytes": 1419928,
+      "sha256": "fa9157c89bbcc91785ee7187af5ad3fbff56ba9bf6e9ea5cf5b5e1dbdb79a22d",
+      "publicationDate": "2026-11-26",
+      "publicationStatus": "published",
+      "reuse": "Subject to the publisher's current terms and attribution requirements; verify before onward redistribution."
+    },
+    {
+      "sourceId": "london-chain-quarterly",
+      "releaseId": "2026-27-q2",
+      "title": "Rough sleeping in London: CHAIN quarterly tables, 2026/27 Q2",
+      "publisher": "Greater London Authority / CHAIN",
+      "releaseUrl": "https://data.london.gov.uk/dataset/rough-sleeping-in-london-chain-reports-2n88x",
+      "file": "workbooks/chain-quarterly.ods",
+      "format": "ods",
+      "bytes": 249903,
+      "sha256": "06a53cd2b3d2a82d84217b0f00697c862f65ca8eb8e61447b2459d45fccef14e",
+      "publicationDate": "2026-10-30",
+      "publicationStatus": "published",
+      "reuse": "Subject to the dataset publisher's current terms and attribution requirements; verify before onward redistribution."
+    },
+    {
+      "sourceId": "mhclg-english-indices-of-deprivation-2025-imd",
+      "releaseId": "imd-2025-file-1-v2",
+      "title": "English Indices of Deprivation 2025: File 1 — Index of Multiple Deprivation",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "releaseUrl": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+      "downloadUrl": "https://assets.publishing.service.gov.uk/media/691dece32c6b98ecdbc500d5/File_1_IoD2025_Index_of_Multiple_Deprivation.xlsx",
+      "file": null,
+      "format": "xlsx",
+      "bytes": 1469027,
+      "sha256": "e2b10ed1b4d00c02cba12770a0d854b53f7ba7a103df8125744bedad4779866b",
+      "publicationDate": "2025-11-17",
+      "publicationStatus": "registered-awaiting-binary-verification",
+      "reuse": "Subject to the publisher's current terms and attribution requirements; verify before onward redistribution."
+    }
+  ]
+}
